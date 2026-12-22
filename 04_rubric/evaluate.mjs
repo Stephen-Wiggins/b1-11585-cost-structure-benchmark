@@ -78,7 +78,6 @@ async function run() {
     rec("V-02", kTot === "120" && kPct === "60.0%" && kDone === "40", `KPI=${kTot}/${kPct}/${kDone}`);
     rec("Q-02", kTot === "120" && kPct === "60.0%" && kDone === "40", `${kTot}/${kDone}/${kPct}`);
 
-    // Independent weekly aggregation check
     const renderedWeeks = await page.$$eval(".week-bar", (els) =>
       els.map((el) => ({ w: el.getAttribute("data-week"), n: Number(el.getAttribute("data-normal")), a: Number(el.getAttribute("data-alert")) }))
     );
@@ -91,20 +90,43 @@ async function run() {
     const allWeeksExact = renderedWeeks.length === 12 && renderedWeeks.every((w) => expectedMap[w.w]?.n === w.n && expectedMap[w.w]?.a === w.a);
     rec("V-03", allWeeksExact, `weeklyBars=${renderedWeeks.length}, allWeeksExact=${allWeeksExact}`);
 
-    const entCnt = await page.locator("[data-entity-item]").count();
-    rec("V-04", entCnt === 5, `entities=${entCnt}`);
+    
+    // V-04: Verify Treemap box areas strictly match monthlyUsd shares both unfiltered & under filter!
+    const boxes90 = await page.$$eval("[data-usd]", (els) => els.map((e) => ({
+      ent: e.getAttribute("data-entity-item"),
+      usd: Number(e.getAttribute("data-usd")),
+      area: Number(e.getAttribute("data-box-area"))
+    })));
+    const totUsd90 = boxes90.reduce((s, b) => s + b.usd, 0);
+    const totArea90 = boxes90.reduce((s, b) => s + b.area, 0);
+    const areaOk90 = boxes90.length === 5 && boxes90.every((b) => {
+      const usdExp = rawRows.filter((r) => r.costCenter === b.ent).reduce((s, r) => s + r.monthlyUsd, 0);
+      const ratioDiff = Math.abs((b.area / totArea90) - (b.usd / totUsd90));
+      return b.usd === usdExp && ratioDiff < 0.035;
+    });
+    await page.click('[data-testid="tier-Reserved"]');
+    const boxesRes = await page.$$eval("[data-usd]", (els) => els.map((e) => ({
+      ent: e.getAttribute("data-entity-item"),
+      usd: Number(e.getAttribute("data-usd")),
+      area: Number(e.getAttribute("data-box-area"))
+    })));
+    const totUsdRes = boxesRes.reduce((s, b) => s + b.usd, 0);
+    const totAreaRes = boxesRes.reduce((s, b) => s + b.area, 0);
+    const areaOkRes = boxesRes.length === 5 && boxesRes.every((b) => Math.abs((b.area / totAreaRes) - (b.usd / totUsdRes)) < 0.035);
+    await page.click('[data-testid="tier-ALL"]');
+    rec("V-04", areaOk90 && areaOkRes, `areaMatch90=${areaOk90}, areaMatchFiltered=${areaOkRes}`);
+
+
     const donCnt = await page.locator(".donut-seg").count();
     rec("V-05", donCnt === 3, `donutSegs=${donCnt}`);
     const trdCnt = await page.locator(".trend-node").count();
     rec("V-06", trdCnt === 12, `trendNodes=${trdCnt}`);
-
     const pillVis = await page.locator('[data-testid="pill-badge"]').isVisible();
     rec("V-07", pillVis, `pill=${pillVis}`);
 
     const hdrSt = await page.$eval('[data-testid="topbar"]', (el) => ({ fg: getComputedStyle(el).color, bg: getComputedStyle(el).backgroundColor }));
     const pillSt = await page.$eval('[data-testid="pill-badge"]', (el) => ({ fg: getComputedStyle(el).color, bg: getComputedStyle(el).backgroundColor }));
-    const hdrCR = cr(hdrSt.fg, hdrSt.bg);
-    const pillCR = cr(pillSt.fg, pillSt.bg);
+    const hdrCR = cr(hdrSt.fg, hdrSt.bg), pillCR = cr(pillSt.fg, pillSt.bg);
     rec("V-12", hdrCR >= 4.5 && pillCR >= 4.5, `header=${hdrCR}:1, pill=${pillCR}:1`);
 
     await page.hover('.week-bar >> nth=0');
@@ -112,7 +134,6 @@ async function run() {
     rec("F-07", Boolean(hvTxt && hvTxt.includes("W01:")), `hover=${hvTxt}`);
     await page.screenshot({ path: path.join(ssDir, "01_dashboard_overview.png"), fullPage: true });
 
-    // F-01 & Q-03: 7D & 30D
     await page.click('[data-testid="range-7D"]');
     const k7 = await page.textContent('[data-testid="kpi-total"]');
     const w7 = await page.$$eval(".week-bar", (els) => els.map((e) => Number(e.getAttribute("data-normal")) + Number(e.getAttribute("data-alert"))));
@@ -123,7 +144,6 @@ async function run() {
     rec("F-01", k7 === "10" && w7.length === 1 && w7[0] === 10 && k30 === "40" && k90 === "120", `7D=${k7}/30D=${k30}/90D=${k90}`);
     rec("Q-03", k7 === "10" && k30 === "40", `7D=${k7}, 30D=${k30}`);
 
-    // F-02, F-03: tier filter
     await page.click('[data-testid="tier-Reserved"]');
     const tierCnt = await page.textContent('[data-testid="kpi-total"]');
     rec("F-02", tierCnt === "40", `tier=Reserved:${tierCnt}`);
@@ -131,7 +151,6 @@ async function run() {
     const allBack = await page.textContent('[data-testid="kpi-total"]');
     rec("F-03", allBack === "120", `resetTier=${allBack}`);
 
-    // F-13, Q-04: Threshold slider low & high probes
     await page.$eval('[data-testid="thresh-slider"]', (el, val) => {
       const s = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set;
       s.call(el, String(val));
@@ -149,10 +168,7 @@ async function run() {
     rec("F-13", pctLow === "80.0%" && pctHigh === "20.0%", `low=${pctLow}, high=${pctHigh}`);
     rec("Q-04", pctLow === "80.0%" && pctHigh === "20.0%", `low=${pctLow}, high=${pctHigh}`);
 
-    // Reset slider before entity cross-filter
     await page.click('[data-testid="reset-btn"]');
-
-    // F-04, V-08: Entity click & dim opacity 0.4
     await page.click('[data-entity-item="Inference"]');
     const entTotal = await page.textContent('[data-testid="kpi-total"]');
     const otherOpacity = await page.$eval('[data-entity-item="Compute"]', (el) => getComputedStyle(el).opacity);
@@ -160,14 +176,12 @@ async function run() {
     rec("V-08", otherOpacity === "0.4", `dimOpacity=${otherOpacity}`);
     await page.screenshot({ path: path.join(ssDir, "02_filtered_state.png"), fullPage: true });
 
-    // F-05, Q-05, Q-06: Combine entity + tier
     await page.click('[data-testid="tier-Reserved"]');
     const bothCnt = await page.textContent('[data-testid="kpi-total"]');
     rec("F-05", bothCnt === "8", `both=${bothCnt}`);
     rec("Q-05", entTotal === "24", `entOnly=${entTotal}`);
     rec("Q-06", bothCnt === "8", `combined=${bothCnt}`);
 
-    // F-14 & Q-07: Strict row-by-row BOM CSV parity across ALL columns!
     const [dl] = await Promise.all([page.waitForEvent("download"), page.click('[data-testid="export-csv-btn"]')]);
     const buf = fs.readFileSync(await dl.path());
     const hasBom = buf[0] === 0xef && buf[1] === 0xbb && buf[2] === 0xbf;
@@ -186,12 +200,10 @@ async function run() {
     rec("F-14", hasBom && rowsExact, `bom=${hasBom}, rows=${dataLines.length}, exactMatch=${rowsExact}`);
     rec("Q-07", hasBom && rowsExact, `bom=${hasBom}, rows=${dataLines.length}, exactMatch=${rowsExact}`);
 
-    // F-06: Reset
     await page.click('[data-testid="reset-btn"]');
     const cleared = await page.textContent('[data-testid="kpi-total"]');
     rec("F-06", cleared === "120", `cleared=${cleared}`);
 
-    // F-11, F-12: Tick + Autoplay
     await page.click('[data-testid="tick-btn"]');
     const tickTxt = await page.textContent('[data-testid="tick-btn"]');
     rec("F-11", Boolean(tickTxt && tickTxt.includes("#1")), `tick=${tickTxt}`);
@@ -200,7 +212,6 @@ async function run() {
     rec("F-12", Boolean(playTxt && playTxt.includes("暂停")), `play=${playTxt}`);
     await page.click('[data-testid="play-btn"]');
 
-    // F-08, V-09, F-09, F-10: Drawer open, 12 nodes, status change, 3 dismiss paths
     await page.click('tbody tr >> nth=0');
     await page.waitForSelector('[role="dialog"]');
     rec("F-08", await page.locator('[role="dialog"]').isVisible(), `dialog=true`);
@@ -221,7 +232,6 @@ async function run() {
     const bgOk = (await page.locator('[role="dialog"]').count()) === 0;
     rec("F-10", escOk && btnOk && bgOk, `esc=${escOk},btn=${btnOk},bg=${bgOk}`);
 
-    // V-11 & Q-08: 390px mobile zero overflow
     await page.setViewportSize({ width: 390, height: 844 });
     await page.waitForTimeout(100);
     const mobSW = await page.evaluate(() => document.documentElement.scrollWidth);

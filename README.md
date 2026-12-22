@@ -2,8 +2,6 @@
 
 本仓库为 Visual Coding 基准任务 `#11585` 的完整标准四件套实现，采用 100% 合成数据（Brand: **FinLedger Ops**）。
 
-## 本地运行与验收
-
 ```bash
 cd 03_reference_solution
 npm ci

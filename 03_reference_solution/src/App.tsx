@@ -60,12 +60,12 @@ export default function App() {
   const maxWeekTotal = Math.max(1, ...weeklyBars.map((w) => w.total));
 
   const entityCounts = useMemo(() => {
+    const base = rowsWithOverrides.filter((r) => r.ageDays <= rangeDays && (selTier === "ALL" || r.commitment === selTier));
     const m: Record<string, number> = {};
     for (const e of ENTITIES) m[e] = 0;
-    for (const r of filtered) m[r.costCenter] = (m[r.costCenter] || 0) + 1;
+    for (const r of base) m[r.costCenter] = (m[r.costCenter] || 0) + 1;
     return m;
-  }, [filtered]);
-  const maxEnt = Math.max(1, ...Object.values(entityCounts));
+  }, [rowsWithOverrides, rangeDays, selTier]);
 
   const tierCounts = useMemo(() => {
     const m: Record<string, number> = {};
@@ -73,6 +73,43 @@ export default function App() {
     for (const r of filtered) m[r.commitment] = (m[r.commitment] || 0) + 1;
     return m;
   }, [filtered]);
+
+  const treemapBoxes = useMemo(() => {
+    const baseRows = rowsWithOverrides.filter((r) => r.ageDays <= rangeDays && (selTier === "ALL" || r.commitment === selTier));
+    const sums = ENTITIES.map((ent, idx) => ({
+      ent,
+      cnt: entityCounts[ent] || 0,
+      usd: baseRows.filter((r) => r.costCenter === ent).reduce((s, r) => s + r.monthlyUsd, 0),
+      color: ["#9d174d", "#047857", "#6d28d9", "#b45309", "#0f766e"][idx]
+    }));
+    const totalUsd = sums.reduce((s, it) => s + it.usd, 0);
+    if (totalUsd <= 0) return [];
+    const sorted = [...sums].filter((s) => s.usd > 0).sort((a, b) => b.usd - a.usd);
+    const W = 500;
+    const H = 172;
+    const topGroup = sorted.slice(0, 2);
+    const botGroup = sorted.slice(2);
+    const topUsd = topGroup.reduce((s, it) => s + it.usd, 0);
+    const botUsd = botGroup.reduce((s, it) => s + it.usd, 0);
+    const row1H = botGroup.length === 0 ? H : Math.max(24, Math.round((topUsd / totalUsd) * H));
+    const row2H = H - row1H;
+    const out: Array<{ ent: string; cnt: number; usd: number; pct: number; x: number; y: number; w: number; h: number; color: string }> = [];
+    let curX = 10;
+    topGroup.forEach((it, i) => {
+      const w = i === topGroup.length - 1 ? 10 + W - curX : Math.max(20, Math.round((it.usd / topUsd) * W));
+      out.push({ ...it, pct: Number(((it.usd / totalUsd) * 100).toFixed(1)), x: curX, y: 8, w, h: row1H });
+      curX += w;
+    });
+    if (botGroup.length > 0) {
+      let curX2 = 10;
+      botGroup.forEach((it, i) => {
+        const w = i === botGroup.length - 1 ? 10 + W - curX2 : Math.max(20, Math.round((it.usd / botUsd) * W));
+        out.push({ ...it, pct: Number(((it.usd / totalUsd) * 100).toFixed(1)), x: curX2, y: 8 + row1H + 4, w, h: Math.max(24, row2H - 4) });
+        curX2 += w;
+      });
+    }
+    return out;
+  }, [rowsWithOverrides, rangeDays, selTier, entityCounts]);
 
   const exportCsv = () => {
     const csv = buildExportCsv(filtered, threshold);
@@ -89,7 +126,7 @@ export default function App() {
       <header className="topbar" data-testid="topbar">
         <div>
           <h1>FinLedger Ops</h1>
-          <div style={{ fontSize: 12, color: "#cbd5e1" }}>5 大成本中心面积结构图与 12 周预算偏差及承诺模型分解面板（100% 合成账本条目）</div>
+          <div style={{ fontSize: 12, color: "#cbd5e1" }}>5 大成本中心按实际美元支出占比分配 Treemap 面积与 12 周预算偏差面板（100% 合成账本）</div>
         </div>
         <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>
           <span className="pill-badge" data-testid="pill-badge">12-Week Live Telemetry</span>
@@ -194,26 +231,28 @@ export default function App() {
           </div>
 
           <div className="panel">
-            <strong style={{ display: "block", marginBottom: 8 }}>5 大成本中心预算占比结构图（点击区块按成本中心联动过滤）</strong>
+            <strong style={{ display: "block", marginBottom: 8 }}>5 大成本中心按支出金额占比面积分布 Treemap（支持筛选联动）</strong>
             <svg viewBox="0 0 520 190" width="520" height="190" data-testid="hero-domain-svg">
-            {ENTITIES.map((ent, idx) => {
-              const cnt = entityCounts[ent] || 0;
-              const isSelected = selEntity === "ALL" || selEntity === ent;
-              const colX = [10, 180, 350, 10, 265][idx];
-              const colY = idx < 3 ? 12 : 102;
-              const boxW = idx < 3 ? 158 : 242;
-              const fill = ["#9d174d", "#047857", "#6d28d9", "#b45309", "#0f766e"][idx];
+            {treemapBoxes.map((b) => {
+              const isSelected = selEntity === "ALL" || selEntity === b.ent;
               return (
                 <g
-                  key={ent}
-                  data-entity-item={ent}
-                  data-count={cnt}
+                  key={b.ent}
+                  data-entity-item={b.ent}
+                  data-count={b.cnt}
+                  data-usd={b.usd}
+                  data-share-pct={b.pct}
+                  data-box-area={b.w * b.h}
                   style={{ opacity: isSelected ? 1 : 0.4, cursor: "pointer" }}
-                  onClick={() => setSelEntity((cur) => (cur === ent ? "ALL" : ent))}
+                  onClick={() => setSelEntity((cur) => (cur === b.ent ? "ALL" : b.ent))}
                 >
-                  <rect data-cost-block={ent} x={colX} y={colY} width={boxW} height="76" rx="8" fill={fill} fillOpacity={0.6 + 0.4 * (cnt / Math.max(1, maxEnt))} />
-                  <text x={colX + 14} y={colY + 32} fontSize="13" fontWeight="700" fill="#ffffff">{ent}</text>
-                  <text x={colX + 14} y={colY + 54} fontSize="12" fill="#f8fafc">{`${cnt} entries`}</text>
+                  <rect data-cost-block={b.ent} x={b.x} y={b.y} width={b.w} height={b.h} rx="6" fill={b.color} stroke="#ffffff" strokeWidth="2" />
+                  {b.w >= 65 && b.h >= 34 && (
+                    <>
+                      <text x={b.x + 8} y={b.y + 20} fontSize="12" fontWeight="700" fill="#ffffff">{`${b.ent} (${b.pct}%)`}</text>
+                      <text x={b.x + 8} y={b.y + 36} fontSize="11" fill="#f8fafc">{`$${b.usd}`}</text>
+                    </>
+                  )}
                 </g>
               );
             })}
