@@ -1,0 +1,7322 @@
+[
+  {
+    "id": "CST-1001",
+    "costCenter": "Compute",
+    "commitment": "Reserved",
+    "variancePct": 4,
+    "monthlyUsd": 2560,
+    "unitCostIndex": 0.82,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1002",
+    "costCenter": "Storage",
+    "commitment": "Reserved",
+    "variancePct": 12,
+    "monthlyUsd": 3730,
+    "unitCostIndex": 0.91,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1003",
+    "costCenter": "Network",
+    "commitment": "Reserved",
+    "variancePct": 17,
+    "monthlyUsd": 4780,
+    "unitCostIndex": 1.0,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1004",
+    "costCenter": "Inference",
+    "commitment": "Reserved",
+    "variancePct": 22,
+    "monthlyUsd": 5830,
+    "unitCostIndex": 1.09,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1005",
+    "costCenter": "License",
+    "commitment": "Reserved",
+    "variancePct": 29,
+    "monthlyUsd": 6960,
+    "unitCostIndex": 1.18,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1006",
+    "costCenter": "Compute",
+    "commitment": "On-Demand",
+    "variancePct": 4,
+    "monthlyUsd": 6810,
+    "unitCostIndex": 1.27,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1007",
+    "costCenter": "Storage",
+    "commitment": "On-Demand",
+    "variancePct": 12,
+    "monthlyUsd": 2880,
+    "unitCostIndex": 1.36,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1008",
+    "costCenter": "Network",
+    "commitment": "On-Demand",
+    "variancePct": 17,
+    "monthlyUsd": 3930,
+    "unitCostIndex": 1.45,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1009",
+    "costCenter": "Inference",
+    "commitment": "On-Demand",
+    "variancePct": 22,
+    "monthlyUsd": 4980,
+    "unitCostIndex": 0.82,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1010",
+    "costCenter": "License",
+    "commitment": "On-Demand",
+    "variancePct": 29,
+    "monthlyUsd": 6110,
+    "unitCostIndex": 0.91,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1011",
+    "costCenter": "Compute",
+    "commitment": "Spot",
+    "variancePct": 4,
+    "monthlyUsd": 5960,
+    "unitCostIndex": 1.0,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1012",
+    "costCenter": "Storage",
+    "commitment": "Spot",
+    "variancePct": 12,
+    "monthlyUsd": 7130,
+    "unitCostIndex": 1.09,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1013",
+    "costCenter": "Network",
+    "commitment": "Spot",
+    "variancePct": 17,
+    "monthlyUsd": 3080,
+    "unitCostIndex": 1.18,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1014",
+    "costCenter": "Inference",
+    "commitment": "Spot",
+    "variancePct": 22,
+    "monthlyUsd": 4130,
+    "unitCostIndex": 1.27,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1015",
+    "costCenter": "License",
+    "commitment": "Spot",
+    "variancePct": 29,
+    "monthlyUsd": 5260,
+    "unitCostIndex": 1.36,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1016",
+    "costCenter": "Compute",
+    "commitment": "Reserved",
+    "variancePct": 4,
+    "monthlyUsd": 5110,
+    "unitCostIndex": 1.45,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1017",
+    "costCenter": "Storage",
+    "commitment": "Reserved",
+    "variancePct": 12,
+    "monthlyUsd": 6280,
+    "unitCostIndex": 0.82,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1018",
+    "costCenter": "Network",
+    "commitment": "Reserved",
+    "variancePct": 17,
+    "monthlyUsd": 7330,
+    "unitCostIndex": 0.91,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1019",
+    "costCenter": "Inference",
+    "commitment": "Reserved",
+    "variancePct": 22,
+    "monthlyUsd": 3280,
+    "unitCostIndex": 1.0,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1020",
+    "costCenter": "License",
+    "commitment": "Reserved",
+    "variancePct": 29,
+    "monthlyUsd": 4410,
+    "unitCostIndex": 1.09,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1021",
+    "costCenter": "Compute",
+    "commitment": "On-Demand",
+    "variancePct": 4,
+    "monthlyUsd": 4260,
+    "unitCostIndex": 1.18,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1022",
+    "costCenter": "Storage",
+    "commitment": "On-Demand",
+    "variancePct": 12,
+    "monthlyUsd": 5430,
+    "unitCostIndex": 1.27,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1023",
+    "costCenter": "Network",
+    "commitment": "On-Demand",
+    "variancePct": 17,
+    "monthlyUsd": 6480,
+    "unitCostIndex": 1.36,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1024",
+    "costCenter": "Inference",
+    "commitment": "On-Demand",
+    "variancePct": 22,
+    "monthlyUsd": 7530,
+    "unitCostIndex": 1.45,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1025",
+    "costCenter": "License",
+    "commitment": "On-Demand",
+    "variancePct": 29,
+    "monthlyUsd": 3560,
+    "unitCostIndex": 0.82,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1026",
+    "costCenter": "Compute",
+    "commitment": "Spot",
+    "variancePct": 4,
+    "monthlyUsd": 3410,
+    "unitCostIndex": 0.91,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1027",
+    "costCenter": "Storage",
+    "commitment": "Spot",
+    "variancePct": 12,
+    "monthlyUsd": 4580,
+    "unitCostIndex": 1.0,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1028",
+    "costCenter": "Network",
+    "commitment": "Spot",
+    "variancePct": 17,
+    "monthlyUsd": 5630,
+    "unitCostIndex": 1.09,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1029",
+    "costCenter": "Inference",
+    "commitment": "Spot",
+    "variancePct": 22,
+    "monthlyUsd": 6680,
+    "unitCostIndex": 1.18,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1030",
+    "costCenter": "License",
+    "commitment": "Spot",
+    "variancePct": 29,
+    "monthlyUsd": 7810,
+    "unitCostIndex": 1.27,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1031",
+    "costCenter": "Compute",
+    "commitment": "Reserved",
+    "variancePct": 4,
+    "monthlyUsd": 2560,
+    "unitCostIndex": 1.36,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1032",
+    "costCenter": "Storage",
+    "commitment": "Reserved",
+    "variancePct": 12,
+    "monthlyUsd": 3730,
+    "unitCostIndex": 1.45,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1033",
+    "costCenter": "Network",
+    "commitment": "Reserved",
+    "variancePct": 17,
+    "monthlyUsd": 4780,
+    "unitCostIndex": 0.82,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1034",
+    "costCenter": "Inference",
+    "commitment": "Reserved",
+    "variancePct": 22,
+    "monthlyUsd": 5830,
+    "unitCostIndex": 0.91,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1035",
+    "costCenter": "License",
+    "commitment": "Reserved",
+    "variancePct": 29,
+    "monthlyUsd": 6960,
+    "unitCostIndex": 1.0,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1036",
+    "costCenter": "Compute",
+    "commitment": "On-Demand",
+    "variancePct": 4,
+    "monthlyUsd": 6810,
+    "unitCostIndex": 1.09,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1037",
+    "costCenter": "Storage",
+    "commitment": "On-Demand",
+    "variancePct": 12,
+    "monthlyUsd": 2880,
+    "unitCostIndex": 1.18,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1038",
+    "costCenter": "Network",
+    "commitment": "On-Demand",
+    "variancePct": 17,
+    "monthlyUsd": 3930,
+    "unitCostIndex": 1.27,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1039",
+    "costCenter": "Inference",
+    "commitment": "On-Demand",
+    "variancePct": 22,
+    "monthlyUsd": 4980,
+    "unitCostIndex": 1.36,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1040",
+    "costCenter": "License",
+    "commitment": "On-Demand",
+    "variancePct": 29,
+    "monthlyUsd": 6110,
+    "unitCostIndex": 1.45,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1041",
+    "costCenter": "Compute",
+    "commitment": "Spot",
+    "variancePct": 4,
+    "monthlyUsd": 5960,
+    "unitCostIndex": 0.82,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1042",
+    "costCenter": "Storage",
+    "commitment": "Spot",
+    "variancePct": 12,
+    "monthlyUsd": 7130,
+    "unitCostIndex": 0.91,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1043",
+    "costCenter": "Network",
+    "commitment": "Spot",
+    "variancePct": 17,
+    "monthlyUsd": 3080,
+    "unitCostIndex": 1.0,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1044",
+    "costCenter": "Inference",
+    "commitment": "Spot",
+    "variancePct": 22,
+    "monthlyUsd": 4130,
+    "unitCostIndex": 1.09,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1045",
+    "costCenter": "License",
+    "commitment": "Spot",
+    "variancePct": 29,
+    "monthlyUsd": 5260,
+    "unitCostIndex": 1.18,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1046",
+    "costCenter": "Compute",
+    "commitment": "Reserved",
+    "variancePct": 4,
+    "monthlyUsd": 5110,
+    "unitCostIndex": 1.27,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1047",
+    "costCenter": "Storage",
+    "commitment": "Reserved",
+    "variancePct": 12,
+    "monthlyUsd": 6280,
+    "unitCostIndex": 1.36,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1048",
+    "costCenter": "Network",
+    "commitment": "Reserved",
+    "variancePct": 17,
+    "monthlyUsd": 7330,
+    "unitCostIndex": 1.45,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1049",
+    "costCenter": "Inference",
+    "commitment": "Reserved",
+    "variancePct": 22,
+    "monthlyUsd": 3280,
+    "unitCostIndex": 0.82,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1050",
+    "costCenter": "License",
+    "commitment": "Reserved",
+    "variancePct": 29,
+    "monthlyUsd": 4410,
+    "unitCostIndex": 0.91,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1051",
+    "costCenter": "Compute",
+    "commitment": "On-Demand",
+    "variancePct": 4,
+    "monthlyUsd": 4260,
+    "unitCostIndex": 1.0,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1052",
+    "costCenter": "Storage",
+    "commitment": "On-Demand",
+    "variancePct": 12,
+    "monthlyUsd": 5430,
+    "unitCostIndex": 1.09,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1053",
+    "costCenter": "Network",
+    "commitment": "On-Demand",
+    "variancePct": 17,
+    "monthlyUsd": 6480,
+    "unitCostIndex": 1.18,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1054",
+    "costCenter": "Inference",
+    "commitment": "On-Demand",
+    "variancePct": 22,
+    "monthlyUsd": 7530,
+    "unitCostIndex": 1.27,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1055",
+    "costCenter": "License",
+    "commitment": "On-Demand",
+    "variancePct": 29,
+    "monthlyUsd": 3560,
+    "unitCostIndex": 1.36,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1056",
+    "costCenter": "Compute",
+    "commitment": "Spot",
+    "variancePct": 4,
+    "monthlyUsd": 3410,
+    "unitCostIndex": 1.45,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1057",
+    "costCenter": "Storage",
+    "commitment": "Spot",
+    "variancePct": 12,
+    "monthlyUsd": 4580,
+    "unitCostIndex": 0.82,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1058",
+    "costCenter": "Network",
+    "commitment": "Spot",
+    "variancePct": 17,
+    "monthlyUsd": 5630,
+    "unitCostIndex": 0.91,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1059",
+    "costCenter": "Inference",
+    "commitment": "Spot",
+    "variancePct": 22,
+    "monthlyUsd": 6680,
+    "unitCostIndex": 1.0,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1060",
+    "costCenter": "License",
+    "commitment": "Spot",
+    "variancePct": 29,
+    "monthlyUsd": 7810,
+    "unitCostIndex": 1.09,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1061",
+    "costCenter": "Compute",
+    "commitment": "Reserved",
+    "variancePct": 4,
+    "monthlyUsd": 2560,
+    "unitCostIndex": 1.18,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1062",
+    "costCenter": "Storage",
+    "commitment": "Reserved",
+    "variancePct": 12,
+    "monthlyUsd": 3730,
+    "unitCostIndex": 1.27,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1063",
+    "costCenter": "Network",
+    "commitment": "Reserved",
+    "variancePct": 17,
+    "monthlyUsd": 4780,
+    "unitCostIndex": 1.36,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1064",
+    "costCenter": "Inference",
+    "commitment": "Reserved",
+    "variancePct": 22,
+    "monthlyUsd": 5830,
+    "unitCostIndex": 1.45,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1065",
+    "costCenter": "License",
+    "commitment": "Reserved",
+    "variancePct": 29,
+    "monthlyUsd": 6960,
+    "unitCostIndex": 0.82,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1066",
+    "costCenter": "Compute",
+    "commitment": "On-Demand",
+    "variancePct": 4,
+    "monthlyUsd": 6810,
+    "unitCostIndex": 0.91,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1067",
+    "costCenter": "Storage",
+    "commitment": "On-Demand",
+    "variancePct": 12,
+    "monthlyUsd": 2880,
+    "unitCostIndex": 1.0,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1068",
+    "costCenter": "Network",
+    "commitment": "On-Demand",
+    "variancePct": 17,
+    "monthlyUsd": 3930,
+    "unitCostIndex": 1.09,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1069",
+    "costCenter": "Inference",
+    "commitment": "On-Demand",
+    "variancePct": 22,
+    "monthlyUsd": 4980,
+    "unitCostIndex": 1.18,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1070",
+    "costCenter": "License",
+    "commitment": "On-Demand",
+    "variancePct": 29,
+    "monthlyUsd": 6110,
+    "unitCostIndex": 1.27,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1071",
+    "costCenter": "Compute",
+    "commitment": "Spot",
+    "variancePct": 4,
+    "monthlyUsd": 5960,
+    "unitCostIndex": 1.36,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1072",
+    "costCenter": "Storage",
+    "commitment": "Spot",
+    "variancePct": 12,
+    "monthlyUsd": 7130,
+    "unitCostIndex": 1.45,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1073",
+    "costCenter": "Network",
+    "commitment": "Spot",
+    "variancePct": 17,
+    "monthlyUsd": 3080,
+    "unitCostIndex": 0.82,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1074",
+    "costCenter": "Inference",
+    "commitment": "Spot",
+    "variancePct": 22,
+    "monthlyUsd": 4130,
+    "unitCostIndex": 0.91,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1075",
+    "costCenter": "License",
+    "commitment": "Spot",
+    "variancePct": 29,
+    "monthlyUsd": 5260,
+    "unitCostIndex": 1.0,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1076",
+    "costCenter": "Compute",
+    "commitment": "Reserved",
+    "variancePct": 4,
+    "monthlyUsd": 5110,
+    "unitCostIndex": 1.09,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1077",
+    "costCenter": "Storage",
+    "commitment": "Reserved",
+    "variancePct": 12,
+    "monthlyUsd": 6280,
+    "unitCostIndex": 1.18,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1078",
+    "costCenter": "Network",
+    "commitment": "Reserved",
+    "variancePct": 17,
+    "monthlyUsd": 7330,
+    "unitCostIndex": 1.27,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1079",
+    "costCenter": "Inference",
+    "commitment": "Reserved",
+    "variancePct": 22,
+    "monthlyUsd": 3280,
+    "unitCostIndex": 1.36,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1080",
+    "costCenter": "License",
+    "commitment": "Reserved",
+    "variancePct": 29,
+    "monthlyUsd": 4410,
+    "unitCostIndex": 1.45,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1081",
+    "costCenter": "Compute",
+    "commitment": "On-Demand",
+    "variancePct": 4,
+    "monthlyUsd": 4260,
+    "unitCostIndex": 0.82,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1082",
+    "costCenter": "Storage",
+    "commitment": "On-Demand",
+    "variancePct": 12,
+    "monthlyUsd": 5430,
+    "unitCostIndex": 0.91,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1083",
+    "costCenter": "Network",
+    "commitment": "On-Demand",
+    "variancePct": 17,
+    "monthlyUsd": 6480,
+    "unitCostIndex": 1.0,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1084",
+    "costCenter": "Inference",
+    "commitment": "On-Demand",
+    "variancePct": 22,
+    "monthlyUsd": 7530,
+    "unitCostIndex": 1.09,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1085",
+    "costCenter": "License",
+    "commitment": "On-Demand",
+    "variancePct": 29,
+    "monthlyUsd": 3560,
+    "unitCostIndex": 1.18,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1086",
+    "costCenter": "Compute",
+    "commitment": "Spot",
+    "variancePct": 4,
+    "monthlyUsd": 3410,
+    "unitCostIndex": 1.27,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1087",
+    "costCenter": "Storage",
+    "commitment": "Spot",
+    "variancePct": 12,
+    "monthlyUsd": 4580,
+    "unitCostIndex": 1.36,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1088",
+    "costCenter": "Network",
+    "commitment": "Spot",
+    "variancePct": 17,
+    "monthlyUsd": 5630,
+    "unitCostIndex": 1.45,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1089",
+    "costCenter": "Inference",
+    "commitment": "Spot",
+    "variancePct": 22,
+    "monthlyUsd": 6680,
+    "unitCostIndex": 0.82,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1090",
+    "costCenter": "License",
+    "commitment": "Spot",
+    "variancePct": 29,
+    "monthlyUsd": 7810,
+    "unitCostIndex": 0.91,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1091",
+    "costCenter": "Compute",
+    "commitment": "Reserved",
+    "variancePct": 4,
+    "monthlyUsd": 2560,
+    "unitCostIndex": 1.0,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1092",
+    "costCenter": "Storage",
+    "commitment": "Reserved",
+    "variancePct": 12,
+    "monthlyUsd": 3730,
+    "unitCostIndex": 1.09,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1093",
+    "costCenter": "Network",
+    "commitment": "Reserved",
+    "variancePct": 17,
+    "monthlyUsd": 4780,
+    "unitCostIndex": 1.18,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1094",
+    "costCenter": "Inference",
+    "commitment": "Reserved",
+    "variancePct": 22,
+    "monthlyUsd": 5830,
+    "unitCostIndex": 1.27,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1095",
+    "costCenter": "License",
+    "commitment": "Reserved",
+    "variancePct": 29,
+    "monthlyUsd": 6960,
+    "unitCostIndex": 1.36,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1096",
+    "costCenter": "Compute",
+    "commitment": "On-Demand",
+    "variancePct": 4,
+    "monthlyUsd": 6810,
+    "unitCostIndex": 1.45,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1097",
+    "costCenter": "Storage",
+    "commitment": "On-Demand",
+    "variancePct": 12,
+    "monthlyUsd": 2880,
+    "unitCostIndex": 0.82,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1098",
+    "costCenter": "Network",
+    "commitment": "On-Demand",
+    "variancePct": 17,
+    "monthlyUsd": 3930,
+    "unitCostIndex": 0.91,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1099",
+    "costCenter": "Inference",
+    "commitment": "On-Demand",
+    "variancePct": 22,
+    "monthlyUsd": 4980,
+    "unitCostIndex": 1.0,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1100",
+    "costCenter": "License",
+    "commitment": "On-Demand",
+    "variancePct": 29,
+    "monthlyUsd": 6110,
+    "unitCostIndex": 1.09,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1101",
+    "costCenter": "Compute",
+    "commitment": "Spot",
+    "variancePct": 4,
+    "monthlyUsd": 5960,
+    "unitCostIndex": 1.18,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1102",
+    "costCenter": "Storage",
+    "commitment": "Spot",
+    "variancePct": 12,
+    "monthlyUsd": 7130,
+    "unitCostIndex": 1.27,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1103",
+    "costCenter": "Network",
+    "commitment": "Spot",
+    "variancePct": 17,
+    "monthlyUsd": 3080,
+    "unitCostIndex": 1.36,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1104",
+    "costCenter": "Inference",
+    "commitment": "Spot",
+    "variancePct": 22,
+    "monthlyUsd": 4130,
+    "unitCostIndex": 1.45,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1105",
+    "costCenter": "License",
+    "commitment": "Spot",
+    "variancePct": 29,
+    "monthlyUsd": 5260,
+    "unitCostIndex": 0.82,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1106",
+    "costCenter": "Compute",
+    "commitment": "Reserved",
+    "variancePct": 4,
+    "monthlyUsd": 5110,
+    "unitCostIndex": 0.91,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1107",
+    "costCenter": "Storage",
+    "commitment": "Reserved",
+    "variancePct": 12,
+    "monthlyUsd": 6280,
+    "unitCostIndex": 1.0,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1108",
+    "costCenter": "Network",
+    "commitment": "Reserved",
+    "variancePct": 17,
+    "monthlyUsd": 7330,
+    "unitCostIndex": 1.09,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1109",
+    "costCenter": "Inference",
+    "commitment": "Reserved",
+    "variancePct": 22,
+    "monthlyUsd": 3280,
+    "unitCostIndex": 1.18,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1110",
+    "costCenter": "License",
+    "commitment": "Reserved",
+    "variancePct": 29,
+    "monthlyUsd": 4410,
+    "unitCostIndex": 1.27,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1111",
+    "costCenter": "Compute",
+    "commitment": "On-Demand",
+    "variancePct": 4,
+    "monthlyUsd": 4260,
+    "unitCostIndex": 1.36,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1112",
+    "costCenter": "Storage",
+    "commitment": "On-Demand",
+    "variancePct": 12,
+    "monthlyUsd": 5430,
+    "unitCostIndex": 1.45,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1113",
+    "costCenter": "Network",
+    "commitment": "On-Demand",
+    "variancePct": 17,
+    "monthlyUsd": 6480,
+    "unitCostIndex": 0.82,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1114",
+    "costCenter": "Inference",
+    "commitment": "On-Demand",
+    "variancePct": 22,
+    "monthlyUsd": 7530,
+    "unitCostIndex": 0.91,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1115",
+    "costCenter": "License",
+    "commitment": "On-Demand",
+    "variancePct": 29,
+    "monthlyUsd": 3560,
+    "unitCostIndex": 1.0,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  },
+  {
+    "id": "CST-1116",
+    "costCenter": "Compute",
+    "commitment": "Spot",
+    "variancePct": 4,
+    "monthlyUsd": 3410,
+    "unitCostIndex": 1.09,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.12
+      },
+      {
+        "t": "T02",
+        "val": 3.56
+      },
+      {
+        "t": "T03",
+        "val": 4.0
+      },
+      {
+        "t": "T04",
+        "val": 4.44
+      },
+      {
+        "t": "T05",
+        "val": 4.88
+      },
+      {
+        "t": "T06",
+        "val": 3.12
+      },
+      {
+        "t": "T07",
+        "val": 3.56
+      },
+      {
+        "t": "T08",
+        "val": 4.0
+      },
+      {
+        "t": "T09",
+        "val": 4.44
+      },
+      {
+        "t": "T10",
+        "val": 4.88
+      },
+      {
+        "t": "T11",
+        "val": 3.12
+      },
+      {
+        "t": "T12",
+        "val": 3.56
+      }
+    ]
+  },
+  {
+    "id": "CST-1117",
+    "costCenter": "Storage",
+    "commitment": "Spot",
+    "variancePct": 12,
+    "monthlyUsd": 4580,
+    "unitCostIndex": 1.18,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 10.68
+      },
+      {
+        "t": "T02",
+        "val": 12.0
+      },
+      {
+        "t": "T03",
+        "val": 13.32
+      },
+      {
+        "t": "T04",
+        "val": 14.64
+      },
+      {
+        "t": "T05",
+        "val": 9.36
+      },
+      {
+        "t": "T06",
+        "val": 10.68
+      },
+      {
+        "t": "T07",
+        "val": 12.0
+      },
+      {
+        "t": "T08",
+        "val": 13.32
+      },
+      {
+        "t": "T09",
+        "val": 14.64
+      },
+      {
+        "t": "T10",
+        "val": 9.36
+      },
+      {
+        "t": "T11",
+        "val": 10.68
+      },
+      {
+        "t": "T12",
+        "val": 12.0
+      }
+    ]
+  },
+  {
+    "id": "CST-1118",
+    "costCenter": "Network",
+    "commitment": "Spot",
+    "variancePct": 17,
+    "monthlyUsd": 5630,
+    "unitCostIndex": 1.27,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Flagged",
+    "series": [
+      {
+        "t": "T01",
+        "val": 17.0
+      },
+      {
+        "t": "T02",
+        "val": 18.87
+      },
+      {
+        "t": "T03",
+        "val": 20.74
+      },
+      {
+        "t": "T04",
+        "val": 13.26
+      },
+      {
+        "t": "T05",
+        "val": 15.13
+      },
+      {
+        "t": "T06",
+        "val": 17.0
+      },
+      {
+        "t": "T07",
+        "val": 18.87
+      },
+      {
+        "t": "T08",
+        "val": 20.74
+      },
+      {
+        "t": "T09",
+        "val": 13.26
+      },
+      {
+        "t": "T10",
+        "val": 15.13
+      },
+      {
+        "t": "T11",
+        "val": 17.0
+      },
+      {
+        "t": "T12",
+        "val": 18.87
+      }
+    ]
+  },
+  {
+    "id": "CST-1119",
+    "costCenter": "Inference",
+    "commitment": "Spot",
+    "variancePct": 22,
+    "monthlyUsd": 6680,
+    "unitCostIndex": 1.36,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Audited",
+    "series": [
+      {
+        "t": "T01",
+        "val": 24.42
+      },
+      {
+        "t": "T02",
+        "val": 26.84
+      },
+      {
+        "t": "T03",
+        "val": 17.16
+      },
+      {
+        "t": "T04",
+        "val": 19.58
+      },
+      {
+        "t": "T05",
+        "val": 22.0
+      },
+      {
+        "t": "T06",
+        "val": 24.42
+      },
+      {
+        "t": "T07",
+        "val": 26.84
+      },
+      {
+        "t": "T08",
+        "val": 17.16
+      },
+      {
+        "t": "T09",
+        "val": 19.58
+      },
+      {
+        "t": "T10",
+        "val": 22.0
+      },
+      {
+        "t": "T11",
+        "val": 24.42
+      },
+      {
+        "t": "T12",
+        "val": 26.84
+      }
+    ]
+  },
+  {
+    "id": "CST-1120",
+    "costCenter": "License",
+    "commitment": "Spot",
+    "variancePct": 29,
+    "monthlyUsd": 7810,
+    "unitCostIndex": 1.45,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Reconciled",
+    "series": [
+      {
+        "t": "T01",
+        "val": 35.38
+      },
+      {
+        "t": "T02",
+        "val": 22.62
+      },
+      {
+        "t": "T03",
+        "val": 25.81
+      },
+      {
+        "t": "T04",
+        "val": 29.0
+      },
+      {
+        "t": "T05",
+        "val": 32.19
+      },
+      {
+        "t": "T06",
+        "val": 35.38
+      },
+      {
+        "t": "T07",
+        "val": 22.62
+      },
+      {
+        "t": "T08",
+        "val": 25.81
+      },
+      {
+        "t": "T09",
+        "val": 29.0
+      },
+      {
+        "t": "T10",
+        "val": 32.19
+      },
+      {
+        "t": "T11",
+        "val": 35.38
+      },
+      {
+        "t": "T12",
+        "val": 22.62
+      }
+    ]
+  }
+]
